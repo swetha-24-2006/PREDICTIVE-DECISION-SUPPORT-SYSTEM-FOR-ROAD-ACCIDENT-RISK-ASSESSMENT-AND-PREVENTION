@@ -1,0 +1,2 @@
+# PREDICTIVE-DECISION-SUPPORT-SYSTEM-FOR-ROAD-ACCIDENT-RISK-ASSESSMENT-AND-PREVENTION
+A web-based Predictive Decision Support System designed utilizing the tools of Python, Django, and MySQL to perform data analysis on road accidents. It includes statistical analysis, risk assessment, predictive analytics, identifying accident hotspots, and a rule-based expert system which provides preventive suggestions.
